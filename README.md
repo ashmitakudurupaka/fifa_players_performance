@@ -4,7 +4,7 @@ Unsupervised clustering project that segments 500+ World Cup 2026 outfield playe
 data-driven **playing-style archetypes** using K-Means, with a full interactive
 **Streamlit performance dashboard** on top.
 
-**Live demo:** *((https://fifaplayersperformance-vrwvj2tnpzfsystgxcwduh.streamlit.app/))*
+**Live demo:** *(https://fifaplayersperformance-vrwvj2tnpzfsystgxcwduh.streamlit.app/)*
 
 ---
 
