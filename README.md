@@ -8,7 +8,7 @@ data-driven **playing-style archetypes** using K-Means, with a full interactive
 
 ---
 
-## 🎯 Project Summary
+## Project Summary
 
 | | |
 |---|---|
@@ -17,16 +17,16 @@ data-driven **playing-style archetypes** using K-Means, with a full interactive
 | **Result** | **Silhouette score improved from 0.47 (naive baseline) to 0.64** (+35% relative) — four clearly interpretable, statistically well-separated playing-style clusters. |
 | **Output** | A reusable, filterable, interactive dashboard (Streamlit + Plotly) for exploring clusters, comparing individual players, and drilling into the underlying data. |
 
-## 🧠 The Four Playing-Style Clusters
+##  The Four Playing-Style Clusters
 
 | Cluster | Profile | Typical Position Mix |
 |---|---|---|
-| 🛡️ **Reliable Defensive Regulars** | Near-constant starters (99.5% start rate), minimal goal involvement, virtually no cards | 52% DEF |
-| 🔄 **Rotational Contributors** | Moderate involvement across every metric, lower start rate — squad depth | Balanced DEF/FWD/MID |
-| 🟨 **Combative Enforcers** | Frequent starters, by far the highest card rate — physical, high-intensity players | 48% DEF, 45% MID |
-| ⚡ **Attacking Impact Players** | Highest goal contribution per 90 by a wide margin, lower start rate — poachers/impact subs | 47% FWD |
+|  **Reliable Defensive Regulars** | Near-constant starters (99.5% start rate), minimal goal involvement, virtually no cards | 52% DEF |
+|  **Rotational Contributors** | Moderate involvement across every metric, lower start rate — squad depth | Balanced DEF/FWD/MID |
+|  **Combative Enforcers** | Frequent starters, by far the highest card rate — physical, high-intensity players | 48% DEF, 45% MID |
+|  **Attacking Impact Players** | Highest goal contribution per 90 by a wide margin, lower start rate — poachers/impact subs | 47% FWD |
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 ├── fifa_playing_style_clustering.ipynb   # Full analysis: EDA → feature engineering → clustering → evaluation
@@ -36,7 +36,7 @@ data-driven **playing-style archetypes** using K-Means, with a full interactive
 └── README.md
 ```
 
-## 🛠️ Methodology
+##  Methodology
 
 1. **Data audit** — identified that `shots`, `shots_on_target`, and `average_rating` were 100%
    missing in the source data and excluded them, rather than silently imputing or ignoring the issue.
@@ -55,7 +55,7 @@ data-driven **playing-style archetypes** using K-Means, with a full interactive
    their statistical signature (not guesswork), and cross-tabulated against player position to
    sanity-check the results against footballing intuition.
 
-## 🚀 Running It Yourself
+##  Running It Yourself
 
 ```bash
 pip install -r requirements.txt
@@ -67,14 +67,14 @@ jupyter notebook fifa_playing_style_clustering.ipynb
 streamlit run dashboard.py
 ```
 
-## 📊 Dashboard Features
+##  Dashboard Features
 
 - **Overview** — interactive PCA cluster map, position mix, goals-vs-assists scatter
 - **Cluster Profiles** — radar "fingerprint" charts, expandable cluster details with top players
 - **Player Comparison** — side-by-side radar comparison of any two players
 - **Player Explorer** — sortable, filterable, downloadable full dataset
 
-## 🔮 Possible Extensions
+##  Possible Extensions
 
 - Incorporate event-level data (passes, tackles, duels, pressures) for genuinely tactical
   (rather than primarily output-based) style clusters
